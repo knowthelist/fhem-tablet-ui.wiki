@@ -1,5 +1,9 @@
 # FAQ
 
+***
+**Achtung:** Die FAQ ist nach [http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ](http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ) umgezogen. Aktualisierungen finden dort statt. Diese Seite wird demnächst gelöscht.
+***
+
 ## Das UI zeigt Statusänderungen erst nach 30s
 
 Sehr wahrscheinlich hast du die Aktualisierungsmethode **longPoll** deaktiviert. Es gibt zwei Aktualisierungsmethoden: shortPoll und longPoll. 
