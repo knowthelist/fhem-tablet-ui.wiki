@@ -1,7 +1,7 @@
 # FAQ
 
 ***
-**Achtung:** Die FAQ ist nach [http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ](http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ) umgezogen. Aktualisierungen finden dort statt. Diese Seite wird demnächst gelöscht.
+**Siehe auch: [http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ](http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ) 
 ***
 
 ## Das UI zeigt Statusänderungen erst nach 30s
@@ -15,3 +15,10 @@ Sehr wahrscheinlich hast du die Aktualisierungsmethode **longPoll** deaktiviert.
 ## Das UI zeigt Statusänderungen gar nicht an
 
 Prüfe zunächst, ob die Statusänderungen nicht vielleicht nur verspätet kommen (siehe [hier](#Das UI zeigt Statusänderungen erst nach 30s)). Wenn tatsächlich keine Statusänderungen im UI ankommen, sind die Werte der data-get-on/off Attribute vermutlich falsch gesetzt. Prüfe im [fhem Eventmonitor](http://www.fhemwiki.de/wiki/Event_monitor) welche Werte die Events, die bei Statusänderungen erzeugt werden, genau haben und passe deine Attribute entsprechend an. Manchmal weichen die erzeugten Events von den Namen der zugehörigen Readings ab. Sollten allerdings gar keine Events erzeugt werden (manche Module erzeugen nicht für jede Readingsänderung ein Event), dann kann die longPoll-Aktualisierung für diese Statusänderung nicht funktionieren.
+
+## Meine Simplecharts werden nicht mehr aktualisiert
+
+Damit der Refresh des Simplechart funktioniert, muss auch ein device angegeben werden, der das Refresh triggert.
+
+                    data-device="THSensorWZ"
+                    data-logdevice="FileLog_THSensorWZ"
