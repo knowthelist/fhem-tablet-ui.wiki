@@ -22,3 +22,11 @@ Damit der Refresh des Simplechart funktioniert, muss auch ein device angegeben w
 
                     data-device="THSensorWZ"
                     data-logdevice="FileLog_THSensorWZ"
+
+## Die Seite wird nicht korrekt geladen. Es fehlen dann einfach mal alle icons und ich muss es zwei drei mal neu laden bis es wieder funktioniert
+
+Mögliche Ursache könnte sein, dass es Fehler im HTML gibt. Je nach Browser können inkorrekte Tags, fehlende Dateien oder auch nicht beendete Tags so etwas auslösen. Das ist manchmal nicht ganz einfach das zu finden. Wenn kein entsprechendes Werkzeugt zum Test da ist, kann ich nur empfehlen das einzugrenzen indem man Teile aus den Seiten herausnimmt, bis es funktioniert.
+
+Für Firefox ist auch die Vewendung von firebug hilfreich, da man etwaige Fehlermeldungen im console/log sehen kann.
+
+Alte Attribute: data-type und data-device anstatt type und device nutzen.
