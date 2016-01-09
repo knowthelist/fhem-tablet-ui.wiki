@@ -1,4 +1,3 @@
-# Switch
 ### Homestatus button 
 to toggle between two states
 ```html
