@@ -1,4 +1,7 @@
-`<li data-row="5" data-col="1" data-sizex="3" data-sizey="3">
+### Popup Dialog 
+usage of a link widget as big close button
+```html
+<li data-row="5" data-col="1" data-sizex="3" data-sizey="3">
   <header>EXAMPLE2</header>
   <!-- place your widget here -->
   <div data-type="popup" data-height="400px" data-width="200px">
@@ -24,4 +27,4 @@
     </div>
   </div>
 </li>
-`
+```
