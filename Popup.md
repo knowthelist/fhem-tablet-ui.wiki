@@ -34,11 +34,11 @@ Warn popup. Opens automatically, if a value is greater then 0
 <li data-row="5" data-col="1" data-sizex="3" data-sizey="3">
   <header>WARN-POPUP</header>
   <!-- place your widget here -->
-  <div data-type="popup" data-device="dummy1" data-get-on="[1-9]\d*"
+  <div data-type="popup" data-device="myWarnDevice" data-get="countWarnings" data-get-on="[1-9]\d*"
        data-height="240px" data-width="240px">
     <div class="dialog">
         <header>WARNUNG</header>
-        <div data-type="label" data-device='dummy2' data-get="warn" class="top-space-3x red big"></div>
+        <div data-type="label" data-device='myWarnDevice' data-get="warnText1" class="top-space-3x red big"></div>
         <div data-type="link" class="round top-space-3x left-space-3x"
              data-width="130" data-height="50"
              data-color="white"
