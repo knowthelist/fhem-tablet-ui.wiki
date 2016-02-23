@@ -16,7 +16,7 @@ to toggle between two states
 ```
 ![](http://knowthelist.github.io/fhem-tablet-ui/homestatus.png)
 
-to toggle between two states
+Colors changed switches
 ```html
       <div data-type="switch" data-device="dummy1" data-icon="fa-tint warn"
        data-off-background-color="#424242" data-off-color="#898989"
@@ -28,4 +28,4 @@ to toggle between two states
         data-off-background-color="#424242" data-off-color="#898989"
         data-on-background-color="#2D6C37" data-on-color="#3CE333" class="warnsamecolor"></div>
 ```
-![](http://knowthelist.github.io/fhem-tablet-ui/homestatus.png)
+![](http://knowthelist.github.io/fhem-tablet-ui/other_colors.png)
