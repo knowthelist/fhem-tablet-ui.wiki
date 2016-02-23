@@ -1,3 +1,6 @@
+### SwiperTabs
+usage of a swiper and switches in tab style
+```html
 <li data-row="1" data-col="3" data-sizex="3" data-sizey="2">
     <header>SWIPERTABS</header>
     <!-- place your widget here -->
@@ -18,3 +21,4 @@
      <div data-type="switch" data-icon="fa-circle"  data-device="AvReceiverZ2" data-get="input" data-set="input" data-get-on='PHONO' data-get-off='!on' data-set-off='' data-off-background-color="#2a2a2a" data-off-color="#505050" data-on-background-color="#2a2a2a" data-on-color="orange" class="swipertab small inline"></div>
 
 </li>
+```
