@@ -22,3 +22,5 @@ usage of a swiper and switches in tab style
 
 </li>
 ```
+
+![](http://knowthelist.github.io/fhem-tablet-ui/swipertabs.png)
