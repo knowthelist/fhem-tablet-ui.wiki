@@ -4,6 +4,7 @@ give your label a id="label1"
 and add following styles to your 
 <link rel="stylesheet" href="/fhem/tablet/css/fhem-tablet-ui-user.css" />
 
+```html
 #hier>.label-precomma{
     font-size:100%;
 }
@@ -24,3 +25,4 @@ and add following styles to your
     top: 1px;
     position: relative;
 }
+```
