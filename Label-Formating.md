@@ -2,7 +2,9 @@ Special format for a label
 
 give your label a id="label1"
 and add following styles to your 
+```html
 <link rel="stylesheet" href="/fhem/tablet/css/fhem-tablet-ui-user.css" />
+```
 
 ```html
 #hier>.label-precomma{
