@@ -1,7 +1,7 @@
 ### Symbol Widget
 
 Symbol shows warn circle if reading is greater then zero
-``
+```html
     <div data-type="symbol"
             data-device="ftuitest"
             data-get="countWarnings"
@@ -11,4 +11,4 @@ Symbol shows warn circle if reading is greater then zero
             onclick="ftui.setFhemStatus('set fritzbox reset');"
             >
     </div>
-``
+```
