@@ -1,5 +1,3 @@
-
-
 Ein neues Widget für v2.2 zur Sprachsynthese auf Basis ResponsiveVoice (http://responsivevoice.org - free for non commercial use).
 
 Mit dem Android Fully Browser, Chrome und Edge funktioniert es soweit wie erwartet, weitere habe ich nicht getestet. Falls du Lust hast, kannst du es dir ja mal anschauen.
@@ -19,3 +17,4 @@ Erweiterte Konfiguration:
     data-rate: Default 1.0
     data-volume: Default 1.0
 
+Hinweis für Chrome auf Android-Tablets: Falls keine Sprache ausgegeben wird, liegt das möglicherweise an der Autoplay-Policy, die es verhindert, dass Audio spielen darf, ohne dass eine Benutzer-Aktion erfolgt ist. Um diese Einstellung zu ändern, muss man chrome://flags aufrufen, nach "Autoplay policy" suchen und dort einstellen, dass man Autoplay auch ohne Benutzer-Aktion ausführen möchte.
