@@ -1,4 +1,4 @@
-Set an element into the middle of a Gridster  li
+### Set an element into the middle of a Gridster  li
 
 ```html
 <li data-row="5" data-col="4" data-sizex="6" data-sizey="3">
@@ -9,10 +9,10 @@ Set an element into the middle of a Gridster  li
 </li>
 ```
 
-Set two elements into a Gridster li.
+### Set two elements into a Gridster li.
 The header also takes up some space. Therefore the next two elements can only use 2x 40% of the total height.
 
--> solution 1: use class="row-40"
+**solution 1:** use class="row-40"
 ```html
 <li data-row="1" data-col="1" data-sizey="2" data-sizex="2">
     <header>SWITCH</header>
@@ -21,7 +21,7 @@ The header also takes up some space. Therefore the next two elements can only us
 </li>
 ```
 
--> solution 1: use class="row" with wrapper div. The height of the wrapper gets automatically calculated (100% - header-height). class="row" for two content elements of the wrapper causes 2x 50% for this elements.
+**solution 2: **use class="row" with wrapper div. The height of the wrapper gets automatically calculated (100% - header-height). class="row" for two content elements of the wrapper causes 2x 50% for this elements.
 ```html
 <li data-row="1" data-col="1" data-sizey="2" data-sizex="2">
     <header>SWITCH</header>
@@ -32,7 +32,7 @@ The header also takes up some space. Therefore the next two elements can only us
 </li>
 ```
 
--> solution 3: use class="vbox" as a wrapper. The height of the vbox gets automatically calculated (100% - header-height).
+**solution 3:** use class="vbox" as a wrapper. The height of the vbox gets automatically calculated (100% - header-height) and the child elements spaced evenly around the box.
 ```html
 <li data-row="1" data-col="1" data-sizey="2" data-sizex="2">
     <header>SWITCH</header>
@@ -42,4 +42,3 @@ The header also takes up some space. Therefore the next two elements can only us
     </div>
 </li>
 ```
-
