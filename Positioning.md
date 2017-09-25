@@ -21,7 +21,7 @@ The header also takes up some space. Therefore the next two elements can only us
 </li>
 ```
 
-**solution 2: **use class="row" with wrapper div. The height of the wrapper gets automatically calculated (100% - header-height). class="row" for two content elements of the wrapper causes 2x 50% for this elements.
+**solution 2:** use class="row" with wrapper div. The height of the wrapper gets automatically calculated (100% - header-height). class="row" for two content elements of the wrapper causes 2x 50% for this elements.
 ```html
 <li data-row="1" data-col="1" data-sizey="2" data-sizex="2">
     <header>SWITCH</header>
